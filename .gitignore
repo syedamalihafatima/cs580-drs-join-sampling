@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+
+# virtual environments
+venv/
+.venv/
+env/
+
+# SNAP datasets: public, large, and downloaded by the user (see data/README.md)
+data/*.txt
+data/*.gz
+
+# macOS
+.DS_Store
