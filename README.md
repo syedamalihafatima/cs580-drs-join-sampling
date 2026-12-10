@@ -16,7 +16,7 @@ The paper is theoretical and contains no experimental section, and we could not
 locate a public implementation. Our contribution is an implementation together
 with an empirical evaluation of the behaviour the paper predicts.
 
-The full write-up is in [`report/CS580_Final_Report.pdf`](report/CS580_Final_Report.pdf).
+The full write-up is in [`CS580_project report .pdf`](CS580_project%20report%20.pdf).
 
 ## What DRS does
 
@@ -66,7 +66,7 @@ run_real_data.py     E7, the two SNAP graphs
 run_timing.py        E9 preprocessing and E10 timings, medians of five runs
 
 results/             CSV output and figures, as used in the report
-report/              the final report
+CS580_project report .pdf   the final report
 data/                where the SNAP graphs go, see data/README.md
 ```
 
