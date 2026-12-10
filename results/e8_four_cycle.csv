@@ -1,0 +1,5 @@
+core_edges,IN,OUT,AGM_over_OUT,measured_trials_per_sample,predicted_trials_per_sample,measured_over_predicted,estimate_error_pct,seconds
+900,4000,26584,601.9,9705.4,9629.9,1.008,0.78,14.3
+1100,4000,59708,268.0,3830.0,4287.5,0.893,11.95,5.8
+1300,4000,113578,140.9,2168.4,2254.0,0.962,3.95,3.2
+1500,4000,203186,78.7,1231.7,1259.9,0.978,2.29,2.2

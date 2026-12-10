@@ -1,0 +1,6 @@
+zipf_alpha,OUT,drs_trials_per_sample,predicted_trials_per_sample,measured_over_predicted,naive_attempts_per_sample
+0.0,421,3197.2,3122.4,1.024,49.7
+0.4,1086,1175.6,1210.4,0.971,27.3
+0.8,8148,157.1,161.3,0.974,5.5
+1.0,14471,91.2,90.8,1.005,3.9
+1.2,19452,65.8,67.6,0.974,2.6

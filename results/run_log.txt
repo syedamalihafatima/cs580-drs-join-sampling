@@ -1,0 +1,94 @@
+
+======================================================================
+E1  Is DRS uniform, and is the naive sampler biased?
+======================================================================
+  seed 1: DRS p =   0.6674   naive p = 0
+  seed 2: DRS p =   0.5421   naive p = 0
+  seed 3: DRS p =   0.1361   naive p = 0
+  seed 4: DRS p =   0.8305   naive p = 0
+  seed 5: DRS p =   0.9343   naive p = 0
+
+  DRS passed the uniformity test in 5 of 5 runs
+  naive passed in 0 of 5 runs
+     saved results/e1_uniformity.csv
+     saved results/e1_uniformity.png
+
+======================================================================
+E2  MAIN EXPERIMENT: trials per sample vs AGM/OUT
+======================================================================
+  IN = 1500 edges (so AGM = IN^1.5 = 58,095) for every point
+    core     OUT    AGM/OUT   measured  predicted   ratio
+     350      67     867.09     7571.3     6936.7   1.091
+     450     157     370.03     3132.9     2960.2   1.058
+     600     416     139.65     1171.0     1117.2   1.048
+     800    1012      57.41      450.2      459.2   0.980
+    1000    1945      29.87      233.9      239.0   0.979
+    1200    3339      17.40      125.2      139.2   0.900
+     saved results/e2_trials_vs_agm_out.csv
+     saved results/e2_trials_vs_agm_out.png
+
+======================================================================
+E3  Scaling: what happens as the graph grows
+======================================================================
+       IN       OUT   ms/sample  trials/sample
+      500        12      27.566         7219.9
+     1000        67      15.791         4175.8
+     2000       578       4.951         1265.8
+     4000      4614       1.703          438.5
+     8000     36835       0.796          145.0
+     saved results/e3_scaling.csv
+     saved results/e3_scaling.png
+
+======================================================================
+E4  Accuracy: estimate error vs number of samples
+======================================================================
+  graph: IN = 2000, true OUT = 728
+       c   mean error %   1/sqrt(c) %
+      10         35.159        31.623
+      30         16.300        18.257
+     100          8.716        10.000
+     300          4.304         5.774
+    1000          1.838         3.162
+    2000          1.543         2.236
+     saved results/e4_accuracy.csv
+     saved results/e4_accuracy.png
+
+======================================================================
+E5  Sampling vs exact computation
+======================================================================
+
+  (a) estimating OUT: exact counting vs DRS
+       IN        OUT   exact (s)   DRS est (s)   error %
+     1000       1865      0.0004        0.5376      2.52
+     2000       6283      0.0008        0.4574      0.39
+     4000      21252      0.0021        0.4122      1.68
+     8000      69085      0.0055        0.3339      0.05
+    16000     207924      0.0161        0.3443      0.14
+     saved results/e5a_estimate_vs_exact.csv
+
+  (b) drawing 100 uniform samples: materialise-then-sample vs DRS
+       IN        OUT   materialise (s)   memory (MB)   DRS (s)
+     2000       6283             0.006           0.6     0.039
+     4000      21252             0.012           1.6     0.025
+     8000      69085             0.048           5.2     0.040
+    16000     207924             0.142          16.1     0.027
+    32000     620990             0.369          47.1     0.039
+     saved results/e5b_sampling_vs_materialise.csv
+     saved results/e5b_sampling_vs_materialise.png
+
+======================================================================
+E6  Skew: DRS vs the naive sampler
+======================================================================
+   alpha      OUT   DRS trials/sample   naive attempts/sample
+     0.0      421              3781.5                    49.7
+     0.4     1086              1271.4                    27.3
+     0.8     8148               157.9                     5.5
+     1.0    14471                82.0                     3.9
+     1.2    19452                69.6                     2.6
+     saved results/e6_skew.csv
+     saved results/e6_skew.png
+
+======================================================================
+DONE in 264 seconds.
+All numbers are in results/*.csv and all plots in results/*.png
+======================================================================

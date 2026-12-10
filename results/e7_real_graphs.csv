@@ -1,0 +1,3 @@
+graph,IN_edges,vertices,true_OUT,AGM,AGM_over_OUT,exact_seconds,drs_estimate,estimate_error_pct,drs_estimate_seconds,measured_trials_per_sample,predicted_trials_per_sample,measured_over_predicted,materialise_100_seconds,materialise_output_MB,drs_100_seconds,drs_index_MB
+soc-Epinions1.txt,508837,75879,3586405,362967738,101.2,0.950,3564614,0.61,2.839,814.6,809.7,1.006,0.859,330.6,0.259,137.7
+wiki-Vote.txt,103689,7115,746557,33388663,44.7,0.104,727355,2.57,1.215,367.2,357.8,1.026,0.124,67.6,0.117,25.5

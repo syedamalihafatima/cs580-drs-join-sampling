@@ -1,0 +1,26 @@
+
+======================================================================
+soc-Epinions1.txt
+======================================================================
+  loaded in 0.5s: 508,837 edges over 75,879 vertices
+  exact triangle count : 3,586,405  (0.95s)
+  index + LP built in 0.36s   AGM = 362,967,738   AGM/OUT = 101.2
+  DRS estimate         : 3,564,614   error 0.61%   (2.84s)
+  trials per sample    : measured 814.6   predicted 809.7   ratio 1.006
+  100 uniform samples:
+      materialise then sample :   0.859s   join output    330.6 MB
+      DRS                     :   0.259s   index          137.7 MB
+
+======================================================================
+wiki-Vote.txt
+======================================================================
+  loaded in 0.1s: 103,689 edges over 7,115 vertices
+  exact triangle count : 746,557  (0.10s)
+  index + LP built in 0.12s   AGM = 33,388,663   AGM/OUT = 44.7
+  DRS estimate         : 727,355   error 2.57%   (1.21s)
+  trials per sample    : measured 367.2   predicted 357.8   ratio 1.026
+  100 uniform samples:
+      materialise then sample :   0.124s   join output     67.6 MB
+      DRS                     :   0.117s   index           25.5 MB
+
+saved results/e7_real_graphs.csv  (2 graphs)
